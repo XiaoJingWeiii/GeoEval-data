@@ -29,12 +29,7 @@ This repository contains the two benchmarks annotated in the unified evaluation 
 
 ## Converting a new dataset into the evaluation language
 
-The input is a JSON list of problems; each entry must contain at least `ID` and `real_language`. The script uses only the Python standard library (Python 3.10+).
-
-```bash
-export AIHUBMIX_API_KEY="your_api_key"
-python convert.py --model deepseek-v4-pro --input my_problems.json --output MySet_unified_formal_language.json
-```
+The input is a JSON list of problems; each entry must contain at least `ID` and `real_language`. 
 
 ## Citation
 
